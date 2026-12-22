@@ -1,0 +1,6 @@
+.private
+.env*
+.next
+node_modules
+*.test.ts
+smoke.mjs
